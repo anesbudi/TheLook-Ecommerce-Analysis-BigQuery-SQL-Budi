@@ -14,4 +14,4 @@
      
 ## Key Takeaways : (kesimpulan dari analisis)
    1. Perusahaan mendapatkan revenue Rp 10 Milyar
-   2. Yang paling laris adalah Sepatu wanita
+   2. Yang paling laris adalah Parfum Gaharu
