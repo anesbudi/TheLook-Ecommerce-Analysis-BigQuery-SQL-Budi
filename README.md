@@ -7,6 +7,9 @@
    - Data sourece : Thelook Ecommerce dari BigQuery
 
      ![Contoh_upload_gambar](assets/4.png)
+
+## Query : 
+   - FIle : [query](/D5_Bootcamp_Case_When_Inner_join.sql)
      
 ## Pertanyaan yang diajukan : 
    - Berapa reveneue yang didapatkan selama  tahun 2025?
