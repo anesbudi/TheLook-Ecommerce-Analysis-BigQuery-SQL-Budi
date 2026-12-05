@@ -5,7 +5,7 @@
      
 ## Datasheet : 
    - Data sourece : Thelook Ecommerce dari BigQuery
-     
+     ![Alternative_Text] ()
 ## Pertanyaan yang diajukan : 
    - Berapa reveneue yang didapatkan selama  tahun 2025?
    - Data apa yang paling laris selama tahun 2025?
